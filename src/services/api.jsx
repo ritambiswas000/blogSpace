@@ -3,18 +3,7 @@ import { auth } from '../config/firebase';
 
 
 //DEVELOPEMENT
-const API_URL = 'http://localhost:5000/api';
-
-const api = axios.create({
-  baseURL: API_URL,
-  headers: {
-    'Content-Type': 'application/json',
-  },
-});
-console.log(API_URL)
-console.log(api)
-
-// const API_URL = '';
+// const API_URL = 'http://localhost:5000/api';
 
 // const api = axios.create({
 //   baseURL: API_URL,
@@ -22,6 +11,17 @@ console.log(api)
 //     'Content-Type': 'application/json',
 //   },
 // });
+// console.log(API_URL)
+// console.log(api)
+
+const API_URL = 'https://blogspace-backend-2dn4.onrender.com/api';
+
+const api = axios.create({
+  baseURL: API_URL,
+  headers: {
+    'Content-Type': 'application/json',
+  },
+});
 
 
 
